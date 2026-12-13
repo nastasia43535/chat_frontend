@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Чат-бот поддержки</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Экран авторизации -->
+  <section class="auth" id="authScreen">
+    <h1 class="auth__title">Чат-бот поддержки</h1>
+    <p class="auth__subtitle">Войдите или зарегистрируйтесь</p>
+
+    <form class="auth__form" id="authForm" novalidate>
+      <label class="auth__label">
+        Email
+        <input class="auth__input" id="emailInput" type="email" placeholder="you@example.com" required>
+      </label>
+      <label class="auth__label">
+        Пароль
+        <input class="auth__input" id="passwordInput" type="password" placeholder="минимум 6 символов" required minlength="6">
+      </label>
+      <p class="auth__error" id="authError"></p>
+      <div class="auth__buttons">
+        <button class="btn btn--primary" id="loginBtn" type="button">Войти</button>
+        <button class="btn btn--secondary" id="registerBtn" type="button">Регистрация</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Экран чата -->
+  <section class="chat hidden" id="chatScreen">
+    <header class="chat__header">
+      <div class="chat__title-wrap">
+        <span class="chat__status-dot"></span>
+        <h2 class="chat__title">Поддержка магазина</h2>
+      </div>
+      <button class="btn btn--ghost" id="logoutBtn" type="button">Выйти</button>
+    </header>
+
+    <div class="chat__messages" id="messagesEl" aria-live="polite"></div>
+
+    <div class="chat__typing hidden" id="typingEl">
+      <span class="typing__dot"></span>
+      <span class="typing__dot"></span>
+      <span class="typing__dot"></span>
+      <span class="typing__text">Бот печатает…</span>
+    </div>
+
+    <form class="chat__input-row" id="messageForm" novalidate>
+      <input
+        class="chat__input"
+        id="messageInput"
+        type="text"
+        placeholder="Введите сообщение…"
+        autocomplete="off"
+        maxlength="1000"
+      >
+      <button class="btn btn--primary" id="sendBtn" type="submit">Отправить</button>
+      <button class="btn btn--danger" id="clearBtn" type="button">Очистить</button>
+    </form>
+  </section>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

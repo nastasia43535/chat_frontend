@@ -1,0 +1,36 @@
+:root {
+  /* Цвета */
+  --color-bg: #eef2ff;
+  --color-surface: #ffffff;
+  --color-primary: #4f46e5;
+  --color-primary-hover: #4338ca;
+  --color-primary-light: #e0e7ff;
+  --color-accent: #06b6d4;
+  --color-user-bubble: linear-gradient(135deg, #4f46e5, #6366f1);
+  --color-bot-bubble: #f3f4f6;
+  --color-text: #1f2937;
+  --color-text-muted: #6b7280;
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-border: #e5e7eb;
+
+  /* Шрифты */
+  --font-main: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-size-sm: 13px;
+  --font-size-base: 15px;
+  --font-size-lg: 18px;
+
+  /* Размеры и отступы */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --gap-xs: 6px;
+  --gap-sm: 10px;
+  --gap-md: 16px;
+  --gap-lg: 24px;
+
+  /* Тени и переходы */
+  --shadow-soft: 0 8px 24px rgba(79, 70, 229, 0.12);
+  --shadow-bubble: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --transition-fast: 0.18s ease;
+}
